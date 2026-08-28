@@ -67,9 +67,22 @@
             "size_bytes": 834630,
             "released_at": "2026-08-28T08:04:46Z",
             "changelog": ""
+          },
+          "0.3.0": {
+            "maya_versions": [
+              "2024",
+              "2025",
+              "2026",
+              "2027"
+            ],
+            "download_url": "packages/cignoir/lotus_gen/0.3.0/lotus_gen-0.3.0.zip",
+            "sha256": "587a053a8a7eaa4755cf8d15cdafa0be4e17efaa4bf31ada87569934d598c2f2",
+            "size_bytes": 837529,
+            "released_at": "2026-08-28T09:15:57Z",
+            "changelog": ""
           }
         },
-        "latest_version": "0.2.0"
+        "latest_version": "0.3.0"
       },
       "first_published_by": "cignoir",
       "first_published_at": "2026-08-28T08:04:46Z",
@@ -241,5 +254,5 @@
     }
   },
   "display_name": "Maya PCG Catalogue",
-  "last_updated": "2026-08-28T08:04:47Z"
+  "last_updated": "2026-08-28T09:15:57Z"
 }
