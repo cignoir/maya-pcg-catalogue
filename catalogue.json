@@ -1,0 +1,245 @@
+{
+  "schema_version": "5.0",
+  "catalogue_id": "77427573-d6e4-4d29-b49e-1ba65f344568",
+  "packages": {
+    "cignoir/kumimono_gen": {
+      "origin": {
+        "type": "embedded",
+        "versions": {
+          "0.1.0": {
+            "maya_versions": [
+              "2024",
+              "2025",
+              "2026",
+              "2027"
+            ],
+            "download_url": "packages/cignoir/kumimono_gen/0.1.0/kumimono_gen-0.1.0.zip",
+            "sha256": "a4c35c383caaef68a644ffc13ed4dc1171c02367e810da1c686835eeed249124",
+            "size_bytes": 146693,
+            "released_at": "2026-08-28T08:04:45Z",
+            "changelog": ""
+          }
+        },
+        "latest_version": "0.1.0"
+      },
+      "first_published_by": "cignoir",
+      "first_published_at": "2026-08-28T08:04:45Z",
+      "namespace": "cignoir",
+      "name": "kumimono_gen",
+      "display_name": "Kumimono Gen",
+      "type": "python_package",
+      "description": {
+        "ja": "寺社建築の斗栱（組物）をプロシージャルに生成する。柱頭に乗る大斗、肘木に乗る巻斗、先端が反った肘木を組み上げ、舟肘木／大斗肘木／平三斗／出三斗／出組／二手先／三手先の7形式に対応。手先肘木と桁行の肘木は同じ高さで十字に組み、尾垂木・実肘木・丸桁・支輪・中備（間斗束／蟇股／詰組）・柱・頭貫・台輪まで通しで作る。寸法は木割（基準寸法×比率）で一括、UVは実寸基準で解析展開済み",
+        "en": "Procedurally generates Japanese temple bracket complexes (tokyo/kumimono). Stacks the large bearing block on the column head, the small blocks on each bracket arm, and bracket arms with curved sweeping ends, across seven historical types from the simple boat bracket up to the three-stepped complex. Cross-lapped arms share one tier height, and tail rafters, purlins, curved soffit boards, intercolumnar struts, columns and head-tie beams come with it. Dimensions follow a single module ratio system, and UVs are laid out analytically at real-world texel density."
+      },
+      "author": "cignoir",
+      "tags": [
+        "modeling",
+        "architecture",
+        "procedural",
+        "japanese",
+        "temple",
+        "bracket",
+        "kumimono",
+        "tokyo",
+        "uv"
+      ],
+      "entry_point": {
+        "type": "python",
+        "module": "kumimono_gen",
+        "function": "show"
+      },
+      "icon": "⛩️"
+    },
+    "cignoir/lotus_gen": {
+      "origin": {
+        "type": "embedded",
+        "versions": {
+          "0.2.0": {
+            "maya_versions": [
+              "2024",
+              "2025",
+              "2026",
+              "2027"
+            ],
+            "download_url": "packages/cignoir/lotus_gen/0.2.0/lotus_gen-0.2.0.zip",
+            "sha256": "6f45f440226021646a391865ff7bfa63d9c576e06781de3d7715905ba319806f",
+            "size_bytes": 834630,
+            "released_at": "2026-08-28T08:04:46Z",
+            "changelog": ""
+          }
+        },
+        "latest_version": "0.2.0"
+      },
+      "first_published_by": "cignoir",
+      "first_published_at": "2026-08-28T08:04:46Z",
+      "namespace": "cignoir",
+      "name": "lotus_gen",
+      "display_name": "Lotus Gen",
+      "type": "python_package",
+      "description": {
+        "ja": "蓮をプロシージャルに生成し、蓮池としてばら撒く。咲き具合スライダひとつでつぼみから満開・散り際まで連続的に変化し、花びら・花托・種・雄しべ・茎・葉をまとめて組み上げる。蓮池タブでは密度・群れ・株の内訳をパラメータで決め、シードひとつで配置を総取り替えできる。同じ株はインスタンスで置くのでシーンは軽いまま。正面／斜め／上面のプレビュー付き。UVは部位ごとに開いて1枚の0-1アトラスに詰めるので、花びら1枚・葉1枚ぶんの絵で池ぜんぶに効く（葉は真上から、花びらは中肋沿い）。株と水面はマテリアルも別。全部が閉じた多様体でN-gonゼロ",
+        "en": "Procedurally generates lotus flowers and scatters them into a pond. A single bloom slider sweeps continuously from bud through full bloom to a spent flower, building petals, receptacle, seeds, stamens, stem and leaves together. The pond tab controls density, clumping and the mix of flowering, seed-pod and leaf-only plants, and one seed reshuffles the whole layout. Repeated plants are placed as instances, so the scene stays light. Front / three-quarter / top previews. Each part is unwrapped the way you would draw it — leaves planar from above, petals along the midrib — and packed into a single 0-1 atlas, so one petal texture and one leaf texture serve the whole pond. Plants and water get separate materials. Every part is a closed manifold with zero n-gons."
+      },
+      "author": "cignoir",
+      "tags": [
+        "modeling",
+        "nature",
+        "procedural",
+        "flower",
+        "foliage",
+        "uv",
+        "scatter",
+        "environment"
+      ],
+      "entry_point": {
+        "type": "python",
+        "module": "lotus_gen",
+        "function": "show"
+      },
+      "icon": "🪷"
+    },
+    "cignoir/rankan_gen": {
+      "origin": {
+        "type": "embedded",
+        "versions": {
+          "0.1.0": {
+            "maya_versions": [
+              "2024",
+              "2025",
+              "2026",
+              "2027"
+            ],
+            "download_url": "packages/cignoir/rankan_gen/0.1.0/rankan_gen-0.1.0.zip",
+            "sha256": "90882819f5276bab9568a3855cd812e1ae55a91ff681abe015e0d67dd77f7264",
+            "size_bytes": 158351,
+            "released_at": "2026-08-28T08:04:46Z",
+            "changelog": ""
+          }
+        },
+        "latest_version": "0.1.0"
+      },
+      "first_published_by": "cignoir",
+      "first_published_at": "2026-08-28T08:04:46Z",
+      "namespace": "cignoir",
+      "name": "rankan_gen",
+      "display_name": "Rankan Gen",
+      "type": "python_package",
+      "description": {
+        "ja": "橋の欄干（高欄）をプロシージャルに生成する。擬宝珠高欄・組高欄・縦格子・横桟・洋風バラスター・パネル・手すりのみの7種に対応し、太鼓橋の反りにも沿わせられる。擬宝珠と石造バラスターは回転体で作り、支間・全長・全高・橋幅はバウンディングボックス指定で逆算。部材同士が刺さらない座標で組み、UVは実寸基準で解析展開済み",
+        "en": "Procedurally generates bridge railings. Seven types — Japanese giboshi and assembled railings, vertical bars, horizontal rails, stone balustrade, panel and handrail only — with optional arched-bridge camber. Giboshi finials and stone balusters are solids of revolution; span, length, height and width can be driven from an overall bounding box. Parts are placed so they never intersect, and UVs are laid out analytically at real-world texel density."
+      },
+      "author": "cignoir",
+      "tags": [
+        "modeling",
+        "architecture",
+        "procedural",
+        "bridge",
+        "railing",
+        "japanese",
+        "uv"
+      ],
+      "entry_point": {
+        "type": "python",
+        "module": "rankan_gen",
+        "function": "show"
+      },
+      "icon": "🏮"
+    },
+    "cignoir/roof_gen": {
+      "origin": {
+        "type": "embedded",
+        "versions": {
+          "0.1.0": {
+            "maya_versions": [
+              "2024",
+              "2025",
+              "2026",
+              "2027"
+            ],
+            "download_url": "packages/cignoir/roof_gen/0.1.0/roof_gen-0.1.0.zip",
+            "sha256": "470c4442cab2b1c5ada3ed6754e5d859034c4091c1251403436665135f787fcd",
+            "size_bytes": 1838413,
+            "released_at": "2026-08-28T08:04:47Z",
+            "changelog": ""
+          }
+        },
+        "latest_version": "0.1.0"
+      },
+      "first_published_by": "cignoir",
+      "first_published_at": "2026-08-28T08:04:47Z",
+      "namespace": "cignoir",
+      "name": "roof_gen",
+      "display_name": "Roof Gen",
+      "type": "python_package",
+      "description": {
+        "ja": "選択した面に世界各国の屋根瓦をプロシージャルに敷き詰める。行数・列数・厚み・重なりをGUIで調整でき、UVは解析的に展開済み。棟パーツも生成できる",
+        "en": "Procedurally tiles roof tiles from around the world onto selected faces. Rows, columns, thickness and lap are GUI-driven, UVs are laid out analytically, and ridge parts can be generated."
+      },
+      "author": "cignoir",
+      "tags": [
+        "modeling",
+        "environment",
+        "architecture",
+        "procedural",
+        "roof",
+        "tile",
+        "uv"
+      ],
+      "entry_point": {
+        "type": "python",
+        "module": "roof_gen",
+        "function": "show"
+      },
+      "icon": "🏯"
+    },
+    "cignoir/stairs_gen": {
+      "origin": {
+        "type": "embedded",
+        "versions": {
+          "0.1.0": {
+            "maya_versions": [
+              "2024",
+              "2025",
+              "2026",
+              "2027"
+            ],
+            "download_url": "packages/cignoir/stairs_gen/0.1.0/stairs_gen-0.1.0.zip",
+            "sha256": "73dd25c72cafadfc92e26363c664ece44de65de5247c57a89b17a6e7dbb71cae",
+            "size_bytes": 188442,
+            "released_at": "2026-08-28T08:04:47Z",
+            "changelog": ""
+          }
+        },
+        "latest_version": "0.1.0"
+      },
+      "first_published_by": "cignoir",
+      "first_published_at": "2026-08-28T08:04:47Z",
+      "namespace": "cignoir",
+      "name": "stairs_gen",
+      "display_name": "Stairs Gen",
+      "type": "python_package",
+      "description": {
+        "ja": "階段をプロシージャルに生成する。段数・踏面・蹴上・鼻出しをGUIで詰めながら側面プレビューで確認でき、蹴上形状4種・側面桁・欄干（縦格子／横桟／パネル／手すりのみ）に対応。部材同士が刺さらない座標で組み、UVは実寸基準で解析展開済み",
+        "en": "Procedurally generates stairs. Step count, tread, riser and nosing are GUI-driven with a live side preview; supports four riser shapes, stringers and railings (balusters, horizontal rails, panels or handrail only). Parts are placed so they never intersect, and UVs are laid out analytically at real-world texel density."
+      },
+      "author": "cignoir",
+      "tags": [
+        "modeling",
+        "architecture",
+        "procedural",
+        "stairs",
+        "railing",
+        "uv"
+      ],
+      "entry_point": {
+        "type": "python",
+        "module": "stairs_gen",
+        "function": "show"
+      },
+      "icon": "🪜"
+    }
+  },
+  "display_name": "Maya PCG Catalogue",
+  "last_updated": "2026-08-28T08:04:47Z"
+}

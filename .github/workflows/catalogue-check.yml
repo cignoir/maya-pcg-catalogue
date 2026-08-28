@@ -1,0 +1,20 @@
+name: catalogue check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install carton-maya
+      - name: Validate catalogue.json and its artifacts
+        run: carton-maya catalogue check catalogue.json
+      - name: Re-hash every artifact against the catalogue
+        run: python tools/verify.py
